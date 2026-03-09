@@ -1,0 +1,118 @@
+{
+  "logo": {
+    "url": "public/img/logo.png",
+    "descripcion": "Logo El Soportal Pedraza"
+  },
+  "galeria": [
+    {
+      "id": 1,
+      "url": "public/img/plaza-mayor-pedraza-vista-desde-puerta.jpg",
+      "descripcion": "Vista de la Plaza Mayor de Pedraza desde la puerta del restaurante",
+    },
+    {
+      "id": 2,
+      "url": "public/img/cordero-lechal-asado-horno-lena.jpg",
+      "descripcion": "Cordero lechal asado en horno de leña en cazuela de barro",
+    },
+    {
+      "id": 3,
+      "url": "public/img/mesa-restaurante-vistas-plaza-mayor-pedraza.jpg",
+      "descripcion": "Mesa del restaurante con vistas a la Plaza Mayor de Pedraza",
+    },
+    {
+      "id": 4,
+      "url": "public/img/fachada-restaurante-el-soportal-pedraza.jpg",
+      "descripcion": "Fachada exterior del Restaurante El Soportal en la Plaza Mayor de Pedraza con terraza",
+    },
+    {
+      "id": 5,
+      "url": "public/img/cartel-casa-de-comidas-el-soportal.jpg",
+      "descripcion": "Cartel de madera Casa de Comidas El Soportal Pedraza",
+    },
+    {
+      "id": 6,
+      "url": "public/img/cordero-lechal-en-horno-lena-con-fuego.jpg",
+      "descripcion": "Cordero lechal asándose dentro del horno de leña con fuego vivo",
+    },
+    {
+      "id": 7,
+      "url": "public/img/cordero-lechal-crudo-cazuela-barro.jpg",
+      "descripcion": "Cuarto de cordero lechal crudo en cazuela de barro antes de hornear",
+    },
+    {
+      "id": 8,
+      "url": "public/img/exterior-restaurante-el-soportal-plaza-mayor.jpg",
+      "descripcion": "Vista exterior del edificio del Restaurante El Soportal en la Plaza Mayor de Pedraza",
+    },
+    {
+      "id": 9,
+      "url": "public/img/barra-bar-restaurante-el-soportal.jpg",
+      "descripcion": "Barra de madera del bar Restaurante El Soportal Pedraza",
+    },
+    {
+      "id": 10,
+      "url": "public/img/lena-cazuelas-barro-horno-asador.jpg",
+      "descripcion": "Leña y cazuelas de barro en el horno asador de El Soportal",
+    },
+    {
+      "id": 11,
+      "url": "public/img/detalle-interior-rustico-restaurante-el-soportal.jpg",
+      "descripcion": "Detalle de decoración interior rústica del Restaurante El Soportal",
+    },
+    {
+      "id": 12,
+      "url": "public/img/sala-comedor-con-vistas-pedraza.jpg",
+      "descripcion": "Sala comedor del restaurante con vistas al pueblo de Pedraza",
+    },
+    {
+      "id": 13,
+      "url": "public/img/salon-principal-chimenea-restaurante-el-soportal.jpg",
+      "descripcion": "Salón principal con chimenea del Restaurante El Soportal Pedraza",
+    },
+    {
+      "id": 14,
+      "url": "public/img/suelo-barro-cocido-tradicional-restaurante.jpg",
+      "descripcion": "Detalle del suelo de barro cocido tradicional del restaurante",
+    },
+    {
+      "id": 15,
+      "url": "public/img/salon-comedor-mesas-restaurante-el-soportal.jpg",
+      "descripcion": "Salón comedor con mesas preparadas del Restaurante El Soportal",
+    },
+    {
+      "id": 16,
+      "url": "public/img/soportal-portico-plaza-mayor-pedraza.jpg",
+      "descripcion": "Soportal y pórtico de piedra de la Plaza Mayor de Pedraza",
+    },
+    {
+      "id": 17,
+      "url": "public/img/entrantes-queso-croquetas-pimientos-ventresca.jpg",
+      "descripcion": "Variedad de entrantes: queso curado, croquetas, pimientos con ventresca y morcilla"
+    },
+    {
+      "id": 18,
+      "url": "public/img/flan-huevo-casero-postre-el-soportal.jpg",
+      "descripcion": "Flan de huevo casero con huevos frescos, postre tradicional de El Soportal"
+    },
+    {
+      "id": 19,
+      "url": "public/img/tarta-san-marcos-casera-el-soportal.jpg",
+      "descripcion": "Tarta de San Marcos casera, postre tradicional de El Soportal Pedraza"
+    },
+    {
+      "id": 20,
+      "url": "public/img/pimientos-rojos-asados-horno-lena.jpg",
+      "descripcion": "Pimientos rojos asados en cazuela de barro frente al horno de leña"
+    },
+    {
+      "id": 21,
+      "url": "public/img/judiones-granja-sopa-castellana-el-soportal.jpg",
+      "descripcion": "Judiones de la Granja, sopa castellana y sopa de cocido, platos de cuchara de El Soportal"
+    },
+    {
+      "id": 22,
+      "url": "public/img/judiones-granja-cazuela-barro-el-soportal.jpg",
+      "descripcion": "Judiones de la Granja en cazuela de barro con pan artesano"
+    }
+  ]
+}

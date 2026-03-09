@@ -1,0 +1,32 @@
+{
+  "nombre": "Restaurante El Soportal",
+  "nombre_legal": "BAR RESTAURANTE EL SOPORTAL SL",
+  "nombre_sitio": "El Soportal Pedraza",
+  "direccion": {
+    "calle": "Plaza Mayor, 7",
+    "localidad": "Pedraza",
+    "provincia": "Segovia",
+    "cp": "40172",
+    "coordenadas": {
+      "latitud": 41.13090220000001,
+      "longitud": -3.811593599999999
+    }
+  },
+  "url": "https://www.restauranteelsoportaladomicilio.com",
+  "descripcion": "Restaurante El Soportal ofrecemos nuestro cordero lechal asado en horno de leña en su domicilio.",
+  "titulo_seo": "Restaurante El Soportal Pedraza | Cordero lechal a domicilio",
+  "keywords": ["Asador", "asado para llevar", "cordero a domicilio", "cordero lechal"],
+  "contacto": {
+    "telefono": "921509826"
+  },
+  "redes_sociales": {
+    "instagram": "https://www.instagram.com/elsoportalpedraza/"
+  },
+  "paginas": [
+    "Inicio",
+    "Carta",
+    "Menús",
+    "Reservas",
+    "Contacto"
+  ]
+}

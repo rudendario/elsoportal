@@ -1,0 +1,44 @@
+{
+  "paleta": {
+    "primario": {
+      "hex": "#CDCAC0",
+      "rgb": "205, 202, 192",
+      "descripcion": "Beige crema — color principal del sitio, fondos y elementos de marca"
+    },
+    "secundario": {
+      "hex": "#7E877F",
+      "rgb": "126, 135, 127",
+      "descripcion": "Verde oliva apagado — botones, acentos y elementos secundarios"
+    },
+    "acento": {
+      "hex": "#2B5672",
+      "rgb": "43, 86, 114",
+      "descripcion": "Azul oscuro — enlaces y elementos de acento"
+    },
+    "oscuro": {
+      "hex": "#323232",
+      "rgb": "50, 50, 50",
+      "descripcion": "Gris oscuro — texto principal"
+    },
+    "negro": {
+      "hex": "#000000",
+      "rgb": "0, 0, 0",
+      "descripcion": "Negro — texto en negrita y títulos"
+    }
+  },
+  "gama_calida": [
+    { "hex": "#F7F5F1", "rgb": "247, 245, 241", "descripcion": "Blanco roto — fondo claro" },
+    { "hex": "#EFECE2", "rgb": "239, 236, 226", "descripcion": "Beige muy claro" },
+    { "hex": "#C6BB97", "rgb": "198, 187, 151", "descripcion": "Beige dorado" },
+    { "hex": "#968653", "rgb": "150, 134, 83",  "descripcion": "Dorado/ocre" },
+    { "hex": "#4B4329", "rgb": "75, 67, 41",    "descripcion": "Marrón oscuro" }
+  ],
+  "escala_grises": [
+    { "hex": "#FBFBFB", "rgb": "251, 251, 251", "label": "color-16" },
+    { "hex": "#D1D1D1", "rgb": "209, 209, 209", "label": "color-11" },
+    { "hex": "#A3A3A3", "rgb": "163, 163, 163", "label": "color-12" },
+    { "hex": "#757575", "rgb": "117, 117, 117", "label": "color-13" },
+    { "hex": "#474747", "rgb": "71, 71, 71",    "label": "color-14" },
+    { "hex": "#191919", "rgb": "25, 25, 25",    "label": "color-15" }
+  ]
+}

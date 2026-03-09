@@ -1,0 +1,98 @@
+{
+  "nota": "Los precios no están publicados en la web. El menú degustación es mínimo para 2 personas.",
+  "secciones": [
+    {
+      "nombre": "MENÚ DEGUSTACIÓN",
+      "descripcion": "Menú para compartir mínimo para 2 personas",
+      "platos": [
+        {
+          "nombre": "ENTRANTES PARA COMPARTIR",
+          "descripcion": "Queso curado de oveja, Croquetas caseras de jamón, Picadillo de matanza, Judiones de la Granja"
+        },
+        {
+          "nombre": "SEGUNDO PLATO",
+          "descripcion": "Cordero lechal en horno de leña acompañado de ensalada de la huerta"
+        },
+        {
+          "nombre": "POSTRE",
+          "descripcion": "Elegir 1 por persona: Tarta de San Marcos, Tarta de Chocolate, Flan de huevo, Cuajada, Arroz con leche"
+        },
+        {
+          "nombre": "BEBIDA NO INCLUIDA"
+        }
+      ]
+    },
+    {
+      "nombre": "ENTRANTES",
+      "platos": [
+        { "nombre": "Gazpacho", "descripcion": "Solo en temporada" },
+        { "nombre": "Sopa castellana" },
+        { "nombre": "Sopa de cocido" },
+        { "nombre": "Judiones de la Granja" },
+        { "nombre": "Espárragos blancos" }
+      ]
+    },
+    {
+      "nombre": "DE CUCHARA",
+      "platos": [
+        { "nombre": "Caldereta de cordero" },
+        { "nombre": "Judiones de la Granja" }
+      ]
+    },
+    {
+      "nombre": "ENSALADAS",
+      "platos": [
+        { "nombre": "Ensalada de la huerta", "descripcion": "Lechuga, tomate y cebolla" },
+        { "nombre": "Ensalada mixta", "descripcion": "Lechuga, tomate, cebolla, atún, espárragos y aceitunas" }
+      ]
+    },
+    {
+      "nombre": "ENTRANTES PARA COMPARTIR",
+      "platos": [
+        { "nombre": "Entremés", "descripcion": "Ibéricos, queso, croquetas y morcilla" },
+        { "nombre": "Surtido ibéricos de bellota", "descripcion": "Lomo, chorizo, salchichón y jamón" },
+        { "nombre": "Jamón ibérico de bellota" },
+        { "nombre": "Lomo ibérico de bellota" },
+        { "nombre": "Queso curado de oveja" },
+        { "nombre": "Croquetas caseras de jamón" },
+        { "nombre": "Morcilla de arroz" },
+        { "nombre": "Chorizo al vino blanco" },
+        { "nombre": "Picadillo de matanza" },
+        { "nombre": "Pimientos rojos asados" },
+        { "nombre": "Pimientos rojos asados con ventresca" }
+      ]
+    },
+    {
+      "nombre": "CARNES",
+      "platos": [
+        { "nombre": "Cuarto de cordero lechal" },
+        { "nombre": "Chuletillas de lechal" },
+        { "nombre": "Ración de cochinillo asado" },
+        { "nombre": "Lomo de cerdo" },
+        { "nombre": "Lomo de vaca" },
+        { "nombre": "Solomillo de vaca" }
+      ]
+    },
+    {
+      "nombre": "PESCADO",
+      "platos": [
+        { "nombre": "Pescado del día" }
+      ]
+    },
+    {
+      "nombre": "POSTRES",
+      "descripcion": "Todos los postres son caseros",
+      "platos": [
+        { "nombre": "Tarta de San Marcos" },
+        { "nombre": "Tarta de chocolate" },
+        { "nombre": "Tarta de queso con arándanos" },
+        { "nombre": "Flan de huevo" },
+        { "nombre": "Cuajada" },
+        { "nombre": "Arroz con leche" },
+        { "nombre": "Ponche Segoviano" },
+        { "nombre": "Helados variados" },
+        { "nombre": "Fruta de temporada" }
+      ]
+    }
+  ]
+}
